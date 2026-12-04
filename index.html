@@ -34,14 +34,13 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stro
 .mini a{padding:7px 14px;border-radius:999px;background:var(--acc);color:var(--on);font-weight:700;font-size:.85rem;text-decoration:none}
 
 /* hero */
-.hero{position:relative;height:min(80svh,620px);min-height:440px;overflow:hidden}
-.hero img{position:absolute;left:0;top:0;width:100%;height:112%;object-fit:cover;object-position:50% 14%;will-change:transform,opacity;filter:saturate(.92) contrast(1.04)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,32,.25) 0%,transparent 28%,transparent 42%,var(--bg) 100%)}
-.hero .tx{position:absolute;left:22px;right:22px;bottom:22px;z-index:2;will-change:transform,opacity}
+.hero{position:relative;padding-bottom:78px;overflow:hidden}
+.hero img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 46%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 46%,transparent 100%);will-change:transform,opacity;filter:saturate(.92) contrast(1.04)}
+.hero .tx{position:absolute;left:22px;right:22px;bottom:16px;z-index:2;will-change:transform,opacity}
 h1{margin:0;font-size:clamp(2.2rem,11vw,2.9rem);line-height:1.05;letter-spacing:-.02em;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.35)}
 .sub{display:flex;align-items:center;gap:10px;margin-top:10px;color:var(--muted);font-weight:600}
 .badge{padding:2px 11px;border:1px solid var(--vio);border-radius:999px;color:var(--vio);font-size:.8rem;font-weight:700}
-@media (prefers-color-scheme:light){.hero::after{background:linear-gradient(180deg,rgba(255,255,255,.2) 0%,transparent 28%,transparent 42%,var(--bg) 100%)}h1{text-shadow:none}}
+@media (prefers-color-scheme:light){h1{text-shadow:none}}
 
 /* quick actions */
 .acts{display:flex;justify-content:space-between;gap:4px;padding:6px 14px 4px}
@@ -136,7 +135,7 @@ h1{margin:0;font-size:clamp(2.2rem,11vw,2.9rem);line-height:1.05;letter-spacing:
   <section class="card rv" id="links">
     <h2>Connect</h2>
     <a class="row hl" href="https://www.linkedin.com/in/zameer-malek" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-in"/></svg></span><span class="t"><b>LinkedIn</b><small>zameer-malek</small></span><svg class="i"><use href="#i-go"/></svg></a>
-    <a class="row" href="https://github.com/zameer00-dev" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-gh"/></svg></span><span class="t"><b>GitHub</b><small>zameer00-dev</small></span><svg class="i"><use href="#i-go"/></svg></a>
+    <a class="row" href="https://github.com/zameeer-dev" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-gh"/></svg></span><span class="t"><b>GitHub</b><small>zameeer-dev</small></span><svg class="i"><use href="#i-go"/></svg></a>
     <a class="row" href="https://zameeer-dev.github.io/portfolio/" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-globe"/></svg></span><span class="t"><b>Portfolio</b><small>see my work</small></span><svg class="i"><use href="#i-go"/></svg></a>
     <a class="row" href="https://www.instagram.com/zameer.malek/" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-ig"/></svg></span><span class="t"><b>Instagram</b><small>@zameer.malek</small></span><svg class="i"><use href="#i-go"/></svg></a>
     <a class="row" href="https://x.com/ZameerMalek" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-x"/></svg></span><span class="t"><b>X</b><small>@ZameerMalek</small></span><svg class="i"><use href="#i-go"/></svg></a>
@@ -161,7 +160,7 @@ h1{margin:0;font-size:clamp(2.2rem,11vw,2.9rem);line-height:1.05;letter-spacing:
 
 <script>
 // ===== edit here =====
-var ME={name:"Zameer Malek",user:"zameer00-dev",phone:"+919974235403",email:"zameer00.dev@gmail.com",
+var ME={name:"Zameer Malek",user:"zameeer-dev",phone:"+919974235403",email:"zameer00.dev@gmail.com",
  linkedin:"https://www.linkedin.com/in/zameer-malek",portfolio:"https://zameeer-dev.github.io/portfolio/",
  instagram:"https://www.instagram.com/zameer.malek/",x:"https://x.com/ZameerMalek",
  site:"https://zameeer-dev.github.io/zameer00-dev.github.io/"};
