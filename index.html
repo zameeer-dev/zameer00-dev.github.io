@@ -3,165 +3,204 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0e1118">
+<meta name="theme-color" content="#0b1020">
 <title>Zameer Malek | vCard</title>
 <meta name="description" content="Student · GDG · Python, C, Azure. Tap to connect.">
-<!-- Link preview (WhatsApp, LinkedIn, etc). Change the domain if you host elsewhere. -->
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Zameer Malek">
 <meta property="og:description" content="Student · GDG · Python, C, Azure. Tap to connect.">
-<meta property="og:url" content="https://zameer00-dev.github.io/">
-<meta property="og:image" content="https://zameer00-dev.github.io/me.jpg">
+<meta property="og:url" content="https://zameeer-dev.github.io/zameer00-dev.github.io/">
+<meta property="og:image" content="https://zameeer-dev.github.io/zameer00-dev.github.io/me.jpg">
 <meta name="twitter:card" content="summary">
+<script>document.documentElement.className+=" js"</script>
 <style>
-:root{--bg:#0e1118;--win:#151926;--bar:#1c2133;--line:#262c42;--text:#e7eaf4;--muted:#7d86a4;--key:#8bd5ff;--str:#ffc47a;--kw:#c9a8ff;--hi:#4fe3c1;--on:#04201a;--mono:ui-monospace,"JetBrains Mono","SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
-@media (prefers-color-scheme:light){:root{--bg:#e9ecf4;--win:#fff;--bar:#eef0f7;--line:#dde1ee;--text:#1b2030;--muted:#5f6884;--key:#0b6fa8;--str:#a85d00;--kw:#6b3fc4;--hi:#0b7a6b;--on:#fff}}
+:root{--bg:#0b1020;--card:#131a2e;--line:rgba(255,255,255,.09);--text:#eef1fa;--muted:#8e99b8;--acc:#4fe3c1;--vio:#8b7cff;--on:#04201a;--p:0;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+@media (prefers-color-scheme:light){:root{--bg:#eef1f8;--card:#fff;--line:rgba(20,30,60,.1);--text:#141a2c;--muted:#5a6683;--acc:#0b7a6b;--vio:#5b4bd6;--on:#fff}}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;min-height:100dvh;padding:calc(24px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left));background:var(--bg);color:var(--text);font-family:var(--mono);font-size:14px;line-height:1.6;display:flex;justify-content:center;align-items:flex-start}
-.win{width:100%;max-width:440px;background:var(--win);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:var(--bar);border-bottom:1px solid var(--line);color:var(--muted);font-size:12px}
-.bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:block}
-.bar i:nth-child(1){background:#ff6b7a}.bar i:nth-child(2){background:#ffc47a}.bar i:nth-child(3){background:#7ee0a8}
-.bar span{margin-left:10px}
-.hero{padding:26px 20px 18px;display:flex;gap:16px;align-items:center}
-.hero img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:2px solid var(--line);flex:none}
-h1{margin:0;font-size:1.45rem;line-height:1.2;font-weight:700;letter-spacing:-.01em}
-.caret{display:inline-block;width:.55ch;height:1.05em;margin-left:2px;vertical-align:-.15em;background:var(--hi);animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.role{margin:6px 0 0;color:var(--muted)}
-.badge{display:inline-block;margin-top:8px;padding:1px 9px;border:1px solid var(--kw);border-radius:999px;color:var(--kw);font-size:12px}
-.code{counter-reset:l;padding:6px 0 20px;border-top:1px solid var(--line)}
-.ln{counter-increment:l;position:relative;padding:1px 16px 1px 52px;min-height:22px}
-.ln::before{content:counter(l);position:absolute;left:0;width:34px;text-align:right;color:var(--muted);opacity:.55}
-.c{color:var(--muted)}.k{color:var(--key)}.s{color:var(--str)}.n{color:var(--kw)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;padding-top:4px;padding-bottom:6px}
-.chip{padding:2px 10px;border:1px solid var(--line);border-radius:6px;transition:border-color .15s,transform .15s}
-a.repo{color:inherit;text-decoration:none;display:block}
-.rn{color:var(--key)}
-.cmds{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
-.cmd{min-height:40px;padding:6px 14px;touch-action:manipulation;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--key);font:inherit;cursor:pointer}
-.out{margin-top:8px;padding:8px 10px;min-height:44px;border-left:2px solid var(--kw);background:var(--bar);border-radius:0 6px 6px 0;white-space:pre-wrap;word-break:break-word}
-.btns{padding-top:6px}
-.btn{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 10px;width:100%;min-height:48px;margin:0 0 9px;padding:9px 14px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;border:1px solid var(--line);border-radius:9px;background:transparent;color:var(--text);font:inherit;font-weight:600;text-decoration:none;cursor:pointer;transition:border-color .15s,background .15s}
-.btn small{min-width:0;overflow-wrap:anywhere;color:var(--muted);font-weight:400;font-size:12px}
-.btn.main{background:var(--hi);border-color:var(--hi);color:var(--on)}
-.btn.main small{color:var(--on);opacity:.75}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.row2 .btn{margin:0;flex-direction:column;justify-content:center;gap:0;padding:6px 8px;text-align:center}
-.qr{display:none;margin:12px auto 0;padding:12px;background:#fff;border-radius:10px;width:max-content;max-width:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45;min-height:100vh}
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+ radial-gradient(70% 45% at 85% calc(8% + var(--p)*70%),color-mix(in srgb,var(--vio) 26%,transparent),transparent),
+ radial-gradient(60% 40% at 10% calc(95% - var(--p)*55%),color-mix(in srgb,var(--acc) 20%,transparent),transparent)}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(var(--p));background:linear-gradient(90deg,var(--acc),var(--vio));z-index:30}
+.wrap{max-width:480px;margin:0 auto;padding:0 0 calc(96px + env(safe-area-inset-bottom))}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* mini header */
+.mini{position:fixed;top:0;left:50%;width:100%;max-width:480px;z-index:25;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transform:translate(-50%,-110%);transition:transform .35s}
+.mini.on{transform:translate(-50%,0)}
+.mini img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.mini b{flex:1;font-size:.98rem}
+.mini a{padding:7px 14px;border-radius:999px;background:var(--acc);color:var(--on);font-weight:700;font-size:.85rem;text-decoration:none}
+
+/* hero */
+.hero{position:relative;height:min(80svh,620px);min-height:440px;overflow:hidden}
+.hero img{position:absolute;left:0;top:0;width:100%;height:112%;object-fit:cover;object-position:50% 14%;will-change:transform,opacity;filter:saturate(.92) contrast(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,32,.25) 0%,transparent 28%,transparent 42%,var(--bg) 100%)}
+.hero .tx{position:absolute;left:22px;right:22px;bottom:22px;z-index:2;will-change:transform,opacity}
+h1{margin:0;font-size:clamp(2.2rem,11vw,2.9rem);line-height:1.05;letter-spacing:-.02em;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.sub{display:flex;align-items:center;gap:10px;margin-top:10px;color:var(--muted);font-weight:600}
+.badge{padding:2px 11px;border:1px solid var(--vio);border-radius:999px;color:var(--vio);font-size:.8rem;font-weight:700}
+@media (prefers-color-scheme:light){.hero::after{background:linear-gradient(180deg,rgba(255,255,255,.2) 0%,transparent 28%,transparent 42%,var(--bg) 100%)}h1{text-shadow:none}}
+
+/* quick actions */
+.acts{display:flex;justify-content:space-between;gap:4px;padding:6px 14px 4px}
+.act{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:7px;border:0;background:none;color:var(--text);font:inherit;font-size:.74rem;text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.act .c{width:min(56px,14.5vw);height:min(56px,14.5vw);border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s,border-color .15s}
+.act:active .c{transform:scale(.93)}
+.act.main .c{background:var(--acc);border-color:var(--acc);color:var(--on)}
+@media (hover:hover){.act:hover .c{border-color:var(--acc);transform:translateY(-2px)}}
+.qr{display:none;margin:16px auto 0;padding:12px;background:#fff;border-radius:14px;width:max-content;max-width:calc(100% - 36px)}
 .qr.on{display:block}
 .qr svg{display:block;width:200px;height:200px;max-width:100%}
-.qrmsg{margin-top:8px;text-align:center;color:var(--muted);font-size:12px}
-.cmd[aria-pressed=true]{border-color:var(--key)}
-@media (hover:hover){.chip:hover{border-color:var(--key);transform:translateY(-1px)}a.repo:hover .rn{text-decoration:underline}.cmd:hover{border-color:var(--key)}.btn:hover{border-color:var(--hi)}.btn.main:hover{filter:brightness(1.08)}}
-:focus-visible{outline:2px solid var(--key);outline-offset:2px}
+.qrmsg{margin:10px 18px 0;text-align:center;color:var(--muted);font-size:.85rem}
+
+/* cards */
+.card{margin:22px 16px 0;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.18)}
+.card h2{margin:10px 12px 6px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.row{display:flex;align-items:center;gap:14px;min-height:62px;padding:8px 12px;border-radius:16px;color:var(--text);text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .15s}
+.row .ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--text) 8%,transparent);flex:none}
+.row .t{flex:1;min-width:0;display:flex;flex-direction:column}
+.row b{font-size:1rem}
+.row small{color:var(--muted);font-family:var(--mono);font-size:.78rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row>svg.i{width:18px;height:18px;opacity:.5}
+.row.hl{background:var(--acc);color:var(--on)}
+.row.hl small{color:var(--on);opacity:.75}
+.row.hl .ic{background:rgba(0,0,0,.14)}
+.row:active{background:color-mix(in srgb,var(--text) 8%,transparent)}
+.row.hl:active{filter:brightness(.95);background:var(--acc)}
+@media (hover:hover){.row:hover{background:color-mix(in srgb,var(--text) 7%,transparent)}.row.hl:hover{background:var(--acc);filter:brightness(1.06)}}
+
+.stats{display:flex;justify-content:space-around;text-align:center;padding:12px 6px 14px}
+.stats b{display:block;font-size:1.35rem;color:var(--acc)}
+.stats span{font-size:.72rem;color:var(--muted)}
+.last{margin:0 12px 10px;padding-top:10px;border-top:1px solid var(--line);font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.foot{margin:22px 16px 0;text-align:center;color:var(--muted);font-size:.85rem}
+.foot button{margin-top:8px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);font:inherit;cursor:pointer;touch-action:manipulation}
+
+/* dock */
+.dock{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:25;display:flex;gap:6px;padding:7px;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;box-shadow:0 12px 32px rgba(0,0,0,.3);transform:translate(-50%,160%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.dock.on{transform:translate(-50%,0)}
+.dock .act{flex:none}
+.dock .act .c{width:46px;height:46px;box-shadow:none}
+
+.toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));z-index:40;padding:9px 16px;border-radius:999px;background:var(--text);color:var(--bg);font-size:.85rem;font-weight:600;opacity:0;pointer-events:none;transform:translate(-50%,8px);transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease;transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
 [hidden]{display:none!important}
-@media (max-width:380px){.hero{flex-direction:column;text-align:center}.ln{padding-left:44px}}
-@media (prefers-reduced-motion:reduce){.caret{animation:none}.chip,.btn{transition:none}}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.mini,.dock,.act .c{transition:none}}
 </style>
 </head>
 <body>
-<main class="win">
-  <div class="bar"><i></i><i></i><i></i><span>zameer_malek.py</span></div>
+<div class="bg"></div><div class="prog"></div>
 
-  <header class="hero">
-    <img src="me.jpg" alt="Zameer Malek" width="92" height="92">
-    <div>
-      <h1 aria-label="Zameer Malek"><span id="nm">Zameer Malek</span><span class="caret" aria-hidden="true"></span></h1>
-      <p class="role">Student</p>
-      <span class="badge">GDG</span>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1.2-1.2-1.8-1-.8.6c-.8-.4-1.5-1.1-1.9-1.9l.6-.8-1-1.8Z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+<symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v.01M14 21h.01M17 21h4v-4"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+<symbol id="i-gh" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+<symbol id="i-go" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+</defs></svg>
+
+<header class="mini" id="mini">
+  <img src="me.jpg" alt="" width="34" height="34"><b>Zameer Malek</b><a href="#links">Connect</a>
+</header>
+
+<main class="wrap">
+  <section class="hero" id="hero">
+    <img id="himg" src="me.jpg" alt="Zameer Malek" width="860" height="860">
+    <div class="tx" id="htx">
+      <h1>Zameer Malek</h1>
+      <div class="sub"><span>Student</span><span class="badge">GDG</span></div>
     </div>
-  </header>
+  </section>
 
-  <div class="code">
-    <div class="ln c"># connect</div>
-    <div class="ln btns">
-      <a class="btn main" href="https://www.linkedin.com/in/zameer-malek" target="_blank" rel="noopener">LinkedIn <small>zameer-malek</small></a>
-      <a class="btn" href="https://github.com/zameer00-dev" target="_blank" rel="noopener">GitHub <small>zameer00-dev</small></a>
-      <a class="btn" id="wa" href="#" target="_blank" rel="noopener">WhatsApp <small>say hi</small></a>
-      <a class="btn" href="mailto:zameer00.dev@gmail.com">Email <small>zameer00.dev@gmail.com</small></a>
-      <button class="btn" id="save" type="button">Save contact <small>.vcf</small></button>
-      <div class="row2">
-        <button class="btn" id="share" type="button">Share card</button>
-        <button class="btn" id="copy" type="button">Copy email</button>
-      </div>
-      <button class="btn" id="qrbtn" type="button" style="margin-top:9px" aria-expanded="false">Show QR code <small>scan to open</small></button>
-      <div class="qr" id="qr"></div>
-      <div class="qrmsg" id="qrmsg" hidden></div>
-    </div>
+  <nav class="acts" id="acts" aria-label="Quick actions">
+    <a class="act main rv" id="wa" href="#" target="_blank" rel="noopener" style="--d:.05s"><span class="c"><svg class="i"><use href="#i-wa"/></svg></span>WhatsApp</a>
+    <a class="act rv" id="ml" href="mailto:zameer00.dev@gmail.com" style="--d:.1s"><span class="c"><svg class="i"><use href="#i-mail"/></svg></span>Email</a>
+    <button class="act rv" data-act="save" type="button" style="--d:.15s"><span class="c"><svg class="i"><use href="#i-save"/></svg></span>Save</button>
+    <button class="act rv" data-act="share" type="button" style="--d:.2s"><span class="c"><svg class="i"><use href="#i-share"/></svg></span>Share</button>
+    <button class="act rv" id="qrbtn" type="button" aria-expanded="false" style="--d:.25s"><span class="c"><svg class="i"><use href="#i-qr"/></svg></span>QR</button>
+  </nav>
+  <div class="qr" id="qr"></div>
+  <div class="qrmsg" id="qrmsg" hidden></div>
 
-    <div class="ln c"># about</div>
-    <div class="ln"><span class="k">status</span><span class="c"> = </span><span class="s">"student"</span></div>
-    <div class="ln"><span class="k">learning</span><span class="c"> = </span><span class="s">"Azure cloud services"</span></div>
+  <section class="card rv" id="links">
+    <h2>Connect</h2>
+    <a class="row hl" href="https://www.linkedin.com/in/zameer-malek" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-in"/></svg></span><span class="t"><b>LinkedIn</b><small>zameer-malek</small></span><svg class="i"><use href="#i-go"/></svg></a>
+    <a class="row" href="https://github.com/zameer00-dev" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-gh"/></svg></span><span class="t"><b>GitHub</b><small>zameer00-dev</small></span><svg class="i"><use href="#i-go"/></svg></a>
+    <a class="row" href="https://zameeer-dev.github.io/portfolio/" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-globe"/></svg></span><span class="t"><b>Portfolio</b><small>see my work</small></span><svg class="i"><use href="#i-go"/></svg></a>
+    <a class="row" href="https://www.instagram.com/zameer.malek/" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-ig"/></svg></span><span class="t"><b>Instagram</b><small>@zameer.malek</small></span><svg class="i"><use href="#i-go"/></svg></a>
+    <a class="row" href="https://x.com/ZameerMalek" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-x"/></svg></span><span class="t"><b>X</b><small>@ZameerMalek</small></span><svg class="i"><use href="#i-go"/></svg></a>
+  </section>
 
-    <div class="ln c"># stack</div>
-    <div class="ln chips">
-      <span class="chip">Python</span><span class="chip">C</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Linux</span>
-    </div>
+  <section class="card rv" id="gh" hidden>
+    <h2>GitHub</h2>
+    <div class="stats"><div><b id="s1">0</b><span>repos</span></div><div><b id="s2">0</b><span>followers</span></div><div><b id="s3">0</b><span>stars</span></div></div>
+    <div class="last" id="last" hidden></div>
+  </section>
 
-    <div id="gh" hidden>
-      <div class="ln c"># github</div>
-      <div id="ghrows"></div>
-    </div>
-
-
-    <div class="ln c"># terminal</div>
-    <div class="ln">
-      <div class="cmds" role="group" aria-label="Run a command">
-        <button class="cmd" type="button" data-c="whoami">whoami</button>
-        <button class="cmd" type="button" data-c="skills">skills</button>
-        <button class="cmd" type="button" data-c="learning">learning</button>
-        <button class="cmd" type="button" data-c="contact">contact</button>
-      </div>
-      <div class="out" id="out" aria-live="polite"><span class="c">Tap a command.</span></div>
-    </div>
-  </div>
+  <p class="foot rv">zameer00.dev@gmail.com<br><button id="copy" type="button">Copy email</button></p>
 </main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="dock" id="dock" aria-label="Quick actions">
+  <a class="act main" id="wa2" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="c"><svg class="i"><use href="#i-wa"/></svg></span></a>
+  <a class="act" href="mailto:zameer00.dev@gmail.com" aria-label="Email"><span class="c"><svg class="i"><use href="#i-mail"/></svg></span></a>
+  <button class="act" data-act="save" type="button" aria-label="Save contact"><span class="c"><svg class="i"><use href="#i-save"/></svg></span></button>
+  <button class="act" data-act="share" type="button" aria-label="Share card"><span class="c"><svg class="i"><use href="#i-share"/></svg></span></button>
+</div>
 
 <script>
 // ===== edit here =====
-var ME={name:"Zameer Malek",user:"zameer00-dev",phone:"+919974235403",email:"zameer00.dev@gmail.com",linkedin:"https://www.linkedin.com/in/zameer-malek",site:"https://zameer00-dev.github.io/"};
-var CMD={
-  whoami:"Zameer Malek, student.\nPart of the GDG community.",
-  skills:"Python, C, HTML, CSS\nGitHub, VS Code, Linux",
-  learning:"Azure cloud services",
-  contact:"WhatsApp  "+ME.phone+"\nEmail     "+ME.email
-};
+var ME={name:"Zameer Malek",user:"zameer00-dev",phone:"+919974235403",email:"zameer00.dev@gmail.com",
+ linkedin:"https://www.linkedin.com/in/zameer-malek",portfolio:"https://zameeer-dev.github.io/portfolio/",
+ instagram:"https://www.instagram.com/zameer.malek/",x:"https://x.com/ZameerMalek",
+ site:"https://zameeer-dev.github.io/zameer00-dev.github.io/"};
 // =====================
 var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function $(id){return document.getElementById(id);}
-function flash(btn,txt){var s=btn.dataset.o||btn.textContent;btn.dataset.o=s;btn.textContent=txt;setTimeout(function(){btn.textContent=s;},1500);}
 
-$("wa").href="https://wa.me/"+ME.phone.replace(/\D/g,"")+"?text="+encodeURIComponent("Hi Zameer! Nice meeting you.");
+// WhatsApp links
+var wl="https://wa.me/"+ME.phone.replace(/\D/g,"")+"?text="+encodeURIComponent("Hi Zameer! Nice meeting you.");
+$("wa").href=wl;$("wa2").href=wl;
 
-// Typing effect for the name
-(function(){var el=$("nm"),full=ME.name,i=0;if(reduce)return;el.textContent="";(function t(){el.textContent=full.slice(0,++i);if(i<full.length)setTimeout(t,70);})();})();
+// Scroll-reveal
+var rv=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window&&!reduce){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.12});
+  rv.forEach(function(el){io.observe(el);});
+}else{rv.forEach(function(el){el.classList.add("in");});}
 
-// Mini terminal
-var out=$("out"),tmr;
-document.querySelectorAll(".cmd").forEach(function(b){
-  b.addEventListener("click",function(){
-    document.querySelectorAll(".cmd").forEach(function(x){x.setAttribute("aria-pressed","false");});
-    b.setAttribute("aria-pressed","true");
-    clearTimeout(tmr);
-    var text="$ "+b.dataset.c+"\n"+CMD[b.dataset.c],i=0;
-    if(reduce){out.textContent=text;return;}
-    out.textContent="";
-    (function t(){out.textContent=text.slice(0,i+=3);if(i<text.length)tmr=setTimeout(t,14);else out.textContent=text;})();
-  });
-});
+// Scroll effects: parallax, shrinking name, sticky header, dock, progress, background drift
+var root=document.documentElement,hero=$("hero"),himg=$("himg"),htx=$("htx"),mini=$("mini"),dock=$("dock"),acts=$("acts"),tick=false;
+function frame(){
+  tick=false;
+  var y=window.scrollY||0,h=hero.offsetHeight,max=Math.max(1,root.scrollHeight-window.innerHeight);
+  root.style.setProperty("--p",Math.min(1,y/max).toFixed(3));
+  if(!reduce&&y<h*1.2){
+    himg.style.transform="translate3d(0,"+(y*.28).toFixed(1)+"px,0)";
+    himg.style.opacity=Math.max(.15,1-y/(h*.95)).toFixed(2);
+    htx.style.transform="translate3d(0,"+(-y*.12).toFixed(1)+"px,0) scale("+Math.max(.8,1-y/(h*3)).toFixed(3)+")";
+    htx.style.transformOrigin="0 100%";
+    htx.style.opacity=Math.max(0,1-y/(h*.7)).toFixed(2);
+  }
+  mini.classList.toggle("on",y>h*.62);
+  dock.classList.toggle("on",acts.getBoundingClientRect().bottom<0);
+}
+function req(){if(!tick){tick=true;requestAnimationFrame(frame);}}
+window.addEventListener("scroll",req,{passive:true});window.addEventListener("resize",req);frame();
 
-// Save contact (.vcf)
-$("save").addEventListener("click",function(){
-  var v=["BEGIN:VCARD","VERSION:3.0","N:Malek;Zameer;;;","FN:"+ME.name,"TEL;TYPE=CELL:"+ME.phone,"EMAIL:"+ME.email,"URL:https://github.com/"+ME.user,"URL:"+ME.linkedin,"END:VCARD"].join("\r\n");
-  var a=document.createElement("a");
-  a.href=URL.createObjectURL(new Blob([v],{type:"text/vcard"}));
-  a.download="Zameer_Malek.vcf";
-  document.body.appendChild(a);a.click();a.remove();
-});
-
-// Share and copy
+// Actions
+var tt;function flash(btn,txt){var t=$("toast");t.textContent=txt;t.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("on");},1600);}
 function pageUrl(){return /^https?:/.test(location.protocol)?location.origin+location.pathname:ME.site;}
 function copyText(t,btn,ok){
   function done(){flash(btn,ok);}
@@ -169,14 +208,25 @@ function copyText(t,btn,ok){
   var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();
   try{document.execCommand("copy");done();}catch(e){flash(btn,"Copy failed");}ta.remove();
 }
-$("share").addEventListener("click",function(){
+function saveContact(){
+  var v=["BEGIN:VCARD","VERSION:3.0","N:Malek;Zameer;;;","FN:"+ME.name,"TEL;TYPE=CELL:"+ME.phone,"EMAIL:"+ME.email,
+    "URL:https://github.com/"+ME.user,"URL:"+ME.linkedin,"URL:"+ME.portfolio,"URL:"+ME.instagram,"URL:"+ME.x,"END:VCARD"].join("\r\n");
+  var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([v],{type:"text/vcard"}));a.download="Zameer_Malek.vcf";
+  document.body.appendChild(a);a.click();a.remove();
+}
+function shareCard(btn){
   var u=pageUrl();
   if(navigator.share){navigator.share({title:ME.name,text:"Zameer Malek's card",url:u}).catch(function(){});}
-  else copyText(u,$("share"),"Link copied");
+  else copyText(u,btn,"Link copied");
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-act]");if(!b)return;
+  if(b.dataset.act==="save")saveContact();
+  if(b.dataset.act==="share")shareCard(b);
 });
 $("copy").addEventListener("click",function(){copyText(ME.email,$("copy"),"Email copied");});
 
-// QR code (library loads only when needed)
+// QR code (library loads only when tapped)
 var qrReady=false;
 $("qrbtn").addEventListener("click",function(){
   var box=$("qr"),msg=$("qrmsg"),btn=$("qrbtn"),open=!box.classList.contains("on");
@@ -189,32 +239,18 @@ $("qrbtn").addEventListener("click",function(){
   function fail(){box.classList.remove("on");btn.setAttribute("aria-expanded","false");msg.textContent="QR needs an internet connection. Try again.";msg.hidden=false;}
 });
 
-// Live GitHub stats + last push (section hides if GitHub is unreachable)
-function row(parts){var d=document.createElement("div");d.className="ln";parts.forEach(function(p){var s=document.createElement("span");s.className=p[0];s.textContent=p[1];d.appendChild(s);});return d;}
+// Live GitHub stats (section stays hidden if GitHub is unreachable)
 function ago(iso){var m=Math.max(1,Math.round((Date.now()-new Date(iso))/60000));if(m<60)return m+" min ago";var h=Math.round(m/60);if(h<24)return h+" h ago";var d=Math.round(h/24);if(d<31)return d+" d ago";return Math.round(d/30)+" mo ago";}
 function get(u){return fetch(u).then(function(r){return r.ok?r.json():Promise.reject();});}
 Promise.all([
   get("https://api.github.com/users/"+ME.user),
-  get("https://api.github.com/users/"+ME.user+"/repos?per_page=100&sort=updated"),
+  get("https://api.github.com/users/"+ME.user+"/repos?per_page=100"),
   get("https://api.github.com/users/"+ME.user+"/events/public?per_page=30").catch(function(){return [];})
-]).then(function(res){
-  var u=res[0],repos=res[1].filter(function(r){return !r.fork;}),ev=res[2];
-  var stars=repos.reduce(function(a,r){return a+r.stargazers_count;},0),count={};
-  repos.forEach(function(r){if(r.language)count[r.language]=(count[r.language]||0)+1;});
-  var langs=Object.keys(count).sort(function(a,b){return count[b]-count[a];}).slice(0,3),box=$("ghrows");
-  box.appendChild(row([["k","repos"],["c"," = "],["n",String(u.public_repos)]]));
-  box.appendChild(row([["k","followers"],["c"," = "],["n",String(u.followers)]]));
-  box.appendChild(row([["k","stars"],["c"," = "],["n",String(stars)]]));
-  if(langs.length)box.appendChild(row([["k","top_langs"],["c"," = "],["s",langs.join(", ")]]));
-  var push=ev.filter(function(e){return e.type==="PushEvent";})[0];
-  if(push)box.appendChild(row([["k","last_push"],["c"," = "],["s",push.repo.name.split("/").pop()+", "+ago(push.created_at)]]));
-  repos.slice(0,3).forEach(function(r){
-    if(r.html_url.indexOf("https://github.com/")!==0)return;
-    var w=row([]),a=document.createElement("a");a.className="repo";a.href=r.html_url;a.target="_blank";a.rel="noopener";
-    var n=document.createElement("span");n.className="rn";n.textContent=r.name;a.appendChild(n);
-    if(r.language){var l=document.createElement("span");l.className="c";l.textContent="  "+r.language;a.appendChild(l);}
-    w.appendChild(a);box.appendChild(w);
-  });
+]).then(function(r){
+  var repos=r[1].filter(function(x){return !x.fork;}),stars=repos.reduce(function(a,x){return a+x.stargazers_count;},0);
+  $("s1").textContent=r[0].public_repos;$("s2").textContent=r[0].followers;$("s3").textContent=stars;
+  var p=r[2].filter(function(e){return e.type==="PushEvent";})[0];
+  if(p){var l=$("last");l.textContent="last push: "+p.repo.name.split("/").pop()+", "+ago(p.created_at);l.hidden=false;}
   $("gh").hidden=false;
 }).catch(function(){});
 </script>
